@@ -1,0 +1,2869 @@
+!
+hostname Trbovl
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.86.41.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 54.86.41.0 0.0.0.255 area 0
+!
+!
+hostname Krsko
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.1 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.37.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 96.37.39.0 0.0.0.255 area 0
+!
+!
+hostname Celje
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 91.29.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 37.50.31.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 91.29.38.0 0.0.0.255 area 0
+ network 37.50.31.0 0.0.0.255 area 0
+!
+!
+hostname Lasko
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.83.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 51.43.30.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 64.83.39.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+!
+!
+hostname PeerKranj
+!
+interface Loopback0
+ ip address 129.1.1.1 255.255.255.0
+!
+interface Ethernet1/0/1
+ ip address 192.1.2.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+!
+hostname Kranj
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.1 255.255.255.0
+ ip ospf cost 1
+ description "To Jeseni"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 24.74.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 81.7.98.1 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.2.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerKranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+ network 24.74.32.0 0.0.0.255 area 0
+ network 81.7.98.0 0.0.0.255 area 0
+!
+!
+hostname Bled
+!
+interface Ethernet1/0/0
+ ip address 81.7.98.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 14.5.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 81.7.98.0 0.0.0.255 area 0
+ network 14.5.38.0 0.0.0.255 area 0
+!
+!
+hostname NovoMe
+!
+interface Ethernet1/0/0
+ ip address 96.37.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 52.94.90.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 96.37.39.0 0.0.0.255 area 0
+ network 52.94.90.0 0.0.0.255 area 0
+!
+!
+hostname Ljublj
+!
+interface Ethernet1/0/0
+ ip address 54.86.41.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 51.43.30.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 66.32.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 82.11.36.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 15.40.48.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 38.22.51.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/6
+ ip address 80.45.85.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 54.86.41.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+ network 66.32.58.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+!
+!
+hostname Tolmin
+!
+interface Ethernet1/0/0
+ ip address 14.5.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 14.5.38.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+!
+!
+hostname NovaGo
+!
+interface Ethernet1/0/0
+ ip address 66.32.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 35.14.13.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.32.58.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+ network 35.14.13.0 0.0.0.255 area 0
+!
+!
+hostname Portor
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.1 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 91.77.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 22.37.35.0 0.0.0.255 area 0
+ network 91.77.32.0 0.0.0.255 area 0
+!
+!
+hostname Gornja
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.1 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 97.11.65.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+!
+!
+hostname Radenc
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.48.18.1 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 68.48.18.0 0.0.0.255 area 0
+!
+!
+hostname Rogasj
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 57.16.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 57.16.34.0 0.0.0.255 area 0
+!
+!
+hostname Senoze
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To Sezana"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.1 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 76.23.97.1 255.255.255.0
+ ip ospf cost 1
+ description "To Postoj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 76.23.97.0 0.0.0.255 area 0
+!
+!
+hostname Jeseni
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+!
+!
+hostname Sezana
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+!
+!
+hostname Divaca
+!
+interface Loopback0
+ ip address 128.1.1.1 255.255.255.0
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.2 255.255.255.0
+ ip ospf cost 1
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.86.71.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 128.1.1.0 0.0.0.255 area 0
+ network 22.37.35.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+!
+hostname Postoj
+!
+interface Ethernet1/0/0
+ ip address 76.23.97.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 76.23.97.0 0.0.0.255 area 0
+!
+!
+hostname Ajdovs
+!
+interface Ethernet1/0/0
+ ip address 35.14.13.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 64.86.71.2 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 35.14.13.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+!
+hostname Kovevj
+!
+interface Ethernet1/0/0
+ ip address 52.94.90.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 82.11.36.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.94.90.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+!
+!
+hostname Kamnik
+!
+interface Ethernet1/0/0
+ ip address 91.29.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 15.40.48.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.29.38.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+!
+!
+hostname Izola
+!
+interface Ethernet1/0/0
+ ip address 91.77.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 46.22.14.1 255.255.255.0
+ ip ospf cost 2
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.77.32.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+!
+hostname Koper
+!
+interface Ethernet1/0/0
+ ip address 24.74.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 38.22.51.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 46.22.14.2 255.255.255.0
+ ip ospf cost 2
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 24.74.32.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+!
+hostname Sloven
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+!
+hostname PeerVelenj
+!
+interface Loopback0
+ ip address 129.1.2.1 255.255.255.0
+!
+interface Ethernet1/0/1
+ ip address 192.1.1.2 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+!
+hostname Velenj
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.1.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerVelenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+!
+hostname Murska
+!
+interface Ethernet1/0/0
+ ip address 68.48.18.2 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.87.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.48.18.0 0.0.0.255 area 0
+ network 68.87.39.0 0.0.0.255 area 0
+!
+!
+hostname Ljutom
+!
+interface Ethernet1/0/0
+ ip address 68.87.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 43.65.78.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.87.39.0 0.0.0.255 area 0
+ network 43.65.78.0 0.0.0.255 area 0
+!
+!
+hostname Ormoz
+!
+interface Ethernet1/0/0
+ ip address 43.65.78.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 43.65.78.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+!
+!
+hostname Ptuj
+!
+interface Ethernet1/0/0
+ ip address 57.16.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 93.96.23.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 57.16.34.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+!
+!
+hostname Maribo
+!
+interface Ethernet1/0/0
+ ip address 64.83.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.45.85.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 97.11.65.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 93.96.23.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 54.25.87.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 73.80.50.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.83.39.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+!
+hostname SlovenID31
+!
+interface Ethernet1/0/0
+ ip address 37.50.31.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 73.80.50.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 37.50.31.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+!
+hostname Dravog
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.25.87.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 52.89.28.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ravnen"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 52.89.28.0 0.0.0.255 area 0
+!
+!
+hostname Ravnen
+!
+interface Ethernet1/0/0
+ ip address 52.89.28.2 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.89.28.0 0.0.0.255 area 0
+!
+
+!
+hostname Ljutom
+!
+interface Ethernet1/0/0
+ ip address 68.87.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 43.65.78.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.87.39.0 0.0.0.255 area 0
+ network 43.65.78.0 0.0.0.255 area 0
+!
+
+!
+hostname Lasko
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.83.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 51.43.30.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 64.83.39.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+!
+
+!
+hostname Dravog
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.25.87.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 52.89.28.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ravnen"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 52.89.28.0 0.0.0.255 area 0
+!
+
+!
+hostname Kovevj
+!
+interface Ethernet1/0/0
+ ip address 52.94.90.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 82.11.36.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.94.90.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+!
+
+!
+hostname Kamnik
+!
+interface Ethernet1/0/0
+ ip address 91.29.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 15.40.48.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.29.38.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+!
+
+!
+hostname NovoMe
+!
+interface Ethernet1/0/0
+ ip address 96.37.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 52.94.90.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 96.37.39.0 0.0.0.255 area 0
+ network 52.94.90.0 0.0.0.255 area 0
+!
+
+!
+hostname Divaca
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.2 255.255.255.0
+ ip ospf cost 2
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.86.71.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+interface lo0
+ ip address 128.1.1.1 255.255.255.0
+!
+router ospf 7
+ maximum-paths 32
+ network 128.1.1.0 0.0.0.255 area 0
+ network 22.37.35.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+
+!
+hostname Ajdovs
+!
+interface Ethernet1/0/0
+ ip address 35.14.13.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 64.86.71.2 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 35.14.13.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+
+!
+hostname Postoj
+!
+interface Ethernet1/0/0
+ ip address 76.23.97.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 76.23.97.0 0.0.0.255 area 0
+!
+
+!
+hostname SlovenID31
+!
+interface Ethernet1/0/0
+ ip address 37.50.31.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 73.80.50.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 37.50.31.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+
+!
+hostname Jeseni
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+!
+
+!
+hostname Sezana
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+!
+
+!
+hostname Rogasj
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 57.16.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 57.16.34.0 0.0.0.255 area 0
+!
+
+!
+hostname Maribo
+!
+interface Ethernet1/0/0
+ ip address 64.83.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.45.85.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 97.11.65.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 93.96.23.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 54.25.87.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 73.80.50.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.83.39.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+
+!
+hostname Celje
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 91.29.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 37.50.31.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 91.29.38.0 0.0.0.255 area 0
+ network 37.50.31.0 0.0.0.255 area 0
+!
+
+!
+hostname Ormoz
+!
+interface Ethernet1/0/0
+ ip address 43.65.78.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 43.65.78.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+!
+
+!
+hostname Velenj
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.1.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerVelenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+
+!
+hostname Ravnen
+!
+interface Ethernet1/0/0
+ ip address 52.89.28.2 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.89.28.0 0.0.0.255 area 0
+!
+
+!
+hostname Ljublj
+!
+interface Ethernet1/0/0
+ ip address 54.86.41.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 51.43.30.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 66.32.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 82.11.36.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 15.40.48.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 38.22.51.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/6
+ ip address 80.45.85.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 54.86.41.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+ network 66.32.58.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+!
+
+!
+hostname Senoze
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To Sezana"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.1 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 76.23.97.1 255.255.255.0
+ ip ospf cost 1
+ description "To Postoj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 76.23.97.0 0.0.0.255 area 0
+!
+
+!
+hostname Portor
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.1 255.255.255.0
+ ip ospf cost 2
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 91.77.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 22.37.35.0 0.0.0.255 area 0
+ network 91.77.32.0 0.0.0.255 area 0
+!
+
+!
+hostname Tolmin
+!
+interface Ethernet1/0/0
+ ip address 14.5.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 14.5.38.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+!
+
+!
+hostname Izola
+!
+interface Ethernet1/0/0
+ ip address 91.77.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 46.22.14.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.77.32.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+
+!
+hostname Gornja
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.1 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 97.11.65.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+!
+
+!
+hostname Koper
+!
+interface Ethernet1/0/0
+ ip address 24.74.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 38.22.51.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 46.22.14.2 255.255.255.0
+ ip ospf cost 1
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 24.74.32.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+
+!
+hostname Radenc
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.48.18.1 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 68.48.18.0 0.0.0.255 area 0
+!
+
+!
+hostname Kranj
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.1 255.255.255.0
+ ip ospf cost 1
+ description "To Jeseni"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 24.74.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 81.7.98.1 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.2.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerKranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+ network 24.74.32.0 0.0.0.255 area 0
+ network 81.7.98.0 0.0.0.255 area 0
+!
+
+!
+hostname NovaGo
+!
+interface Ethernet1/0/0
+ ip address 66.32.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 35.14.13.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.32.58.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+ network 35.14.13.0 0.0.0.255 area 0
+!
+
+!
+hostname Sloven
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+
+!
+hostname Bled
+!
+interface Ethernet1/0/0
+ ip address 81.7.98.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 14.5.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 81.7.98.0 0.0.0.255 area 0
+ network 14.5.38.0 0.0.0.255 area 0
+!
+
+!
+hostname Murska
+!
+interface Ethernet1/0/0
+ ip address 68.48.18.2 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.87.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.48.18.0 0.0.0.255 area 0
+ network 68.87.39.0 0.0.0.255 area 0
+!
+
+!
+hostname PeerVelenj
+!
+interface Ethernet1/0/1
+ ip address 192.1.1.2 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+interface lo0
+ ip address 129.1.2.1 255.255.255.0
+!
+
+!
+hostname Ptuj
+!
+interface Ethernet1/0/0
+ ip address 57.16.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 93.96.23.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 57.16.34.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+!
+
+!
+hostname PeerKranj
+!
+interface Ethernet1/0/1
+ ip address 192.1.2.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface lo0
+ ip address 129.1.1.1 255.255.255.0
+!
+
+!
+hostname Krsko
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.1 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.37.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 96.37.39.0 0.0.0.255 area 0
+!
+
+!
+hostname Trbovl
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.86.41.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 54.86.41.0 0.0.0.255 area 0
+!
+
+Configuration of Ljutom:
+!
+hostname Ljutom
+!
+interface Ethernet1/0/0
+ ip address 68.87.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 43.65.78.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.87.39.0 0.0.0.255 area 0
+ network 43.65.78.0 0.0.0.255 area 0
+!
+
+Configuration of Lasko:
+!
+hostname Lasko
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.83.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 51.43.30.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 64.83.39.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+!
+
+Configuration of Dravog:
+!
+hostname Dravog
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.25.87.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 52.89.28.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ravnen"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 52.89.28.0 0.0.0.255 area 0
+!
+
+Configuration of Kovevj:
+!
+hostname Kovevj
+!
+interface Ethernet1/0/0
+ ip address 52.94.90.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 82.11.36.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.94.90.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+!
+
+Configuration of Kamnik:
+!
+hostname Kamnik
+!
+interface Ethernet1/0/0
+ ip address 91.29.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 15.40.48.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.29.38.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+!
+
+Configuration of NovoMe:
+!
+hostname NovoMe
+!
+interface Ethernet1/0/0
+ ip address 96.37.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 52.94.90.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 96.37.39.0 0.0.0.255 area 0
+ network 52.94.90.0 0.0.0.255 area 0
+!
+
+Configuration of Divaca:
+!
+hostname Divaca
+!
+interface Loopback0
+ ip address 128.1.1.1 255.255.255.0
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.2 255.255.255.0
+ ip ospf cost 1
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 64.86.71.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 128.1.1.0 0.0.0.255 area 0
+ network 22.37.35.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+
+Configuration of Ajdovs:
+!
+hostname Ajdovs
+!
+interface Ethernet1/0/0
+ ip address 35.14.13.2 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 64.86.71.2 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 35.14.13.0 0.0.0.255 area 0
+ network 64.86.71.0 0.0.0.255 area 0
+!
+
+Configuration of Postoj:
+!
+hostname Postoj
+!
+interface Ethernet1/0/0
+ ip address 76.23.97.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 76.23.97.0 0.0.0.255 area 0
+!
+
+Configuration of SlovenID31:
+!
+hostname SlovenID31
+!
+interface Ethernet1/0/0
+ ip address 37.50.31.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 73.80.50.2 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 37.50.31.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+
+Configuration of Jeseni:
+!
+hostname Jeseni
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+!
+
+Configuration of Sezana:
+!
+hostname Sezana
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Senoze"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+!
+
+Configuration of Rogasj:
+!
+hostname Rogasj
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.2 255.255.255.0
+ ip ospf cost 1
+ description "To Krsko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 57.16.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 57.16.34.0 0.0.0.255 area 0
+!
+
+Configuration of Maribo:
+!
+hostname Maribo
+!
+interface Ethernet1/0/0
+ ip address 64.83.39.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.45.85.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 97.11.65.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 93.96.23.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 54.25.87.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 73.80.50.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.83.39.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+ network 54.25.87.0 0.0.0.255 area 0
+ network 73.80.50.0 0.0.0.255 area 0
+!
+
+Configuration of Celje:
+!
+hostname Celje
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.45.46.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 91.29.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 37.50.31.1 255.255.255.0
+ ip ospf cost 1
+ description "To SlovenID31"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 96.45.46.0 0.0.0.255 area 0
+ network 91.29.38.0 0.0.0.255 area 0
+ network 37.50.31.0 0.0.0.255 area 0
+!
+
+Configuration of Ormoz:
+!
+hostname Ormoz
+!
+interface Ethernet1/0/0
+ ip address 43.65.78.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ptuj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 43.65.78.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+!
+
+Configuration of Velenj:
+!
+hostname Velenj
+!
+interface Ethernet1/0/0
+ ip address 66.90.75.2 255.255.255.0
+ ip ospf cost 1
+ description "To Celje"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.2 255.255.255.0
+ ip ospf cost 1
+ description "To Sloven"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.1.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerVelenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.90.75.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+
+Configuration of Ravnen:
+!
+hostname Ravnen
+!
+interface Ethernet1/0/0
+ ip address 52.89.28.2 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 52.89.28.0 0.0.0.255 area 0
+!
+
+Configuration of Ljublj:
+!
+hostname Ljublj
+!
+interface Ethernet1/0/0
+ ip address 54.86.41.2 255.255.255.0
+ ip ospf cost 1
+ description "To Trbovl"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 51.43.30.2 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 66.32.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/3
+ ip address 82.11.36.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kovevj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/4
+ ip address 15.40.48.1 255.255.255.0
+ ip ospf cost 1
+ description "To Kamnik"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/5
+ ip address 38.22.51.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/6
+ ip address 80.45.85.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 54.86.41.0 0.0.0.255 area 0
+ network 51.43.30.0 0.0.0.255 area 0
+ network 66.32.58.0 0.0.0.255 area 0
+ network 82.11.36.0 0.0.0.255 area 0
+ network 15.40.48.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 80.45.85.0 0.0.0.255 area 0
+!
+
+Configuration of Senoze:
+!
+hostname Senoze
+!
+interface Ethernet1/0/0
+ ip address 28.30.58.1 255.255.255.0
+ ip ospf cost 1
+ description "To Sezana"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 17.27.27.1 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 76.23.97.1 255.255.255.0
+ ip ospf cost 1
+ description "To Postoj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 28.30.58.0 0.0.0.255 area 0
+ network 17.27.27.0 0.0.0.255 area 0
+ network 76.23.97.0 0.0.0.255 area 0
+!
+
+Configuration of Portor:
+!
+hostname Portor
+!
+interface Ethernet1/0/0
+ ip address 22.37.35.1 255.255.255.0
+ ip ospf cost 1
+ description "To Divaca"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 91.77.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 22.37.35.0 0.0.0.255 area 0
+ network 91.77.32.0 0.0.0.255 area 0
+!
+
+Configuration of Tolmin:
+!
+hostname Tolmin
+!
+interface Ethernet1/0/0
+ ip address 14.5.38.2 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovaGo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 14.5.38.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+!
+
+Configuration of Izola:
+!
+hostname Izola
+!
+interface Ethernet1/0/0
+ ip address 91.77.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Portor"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 46.22.14.1 255.255.255.0
+ ip ospf cost 2
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 91.77.32.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+
+Configuration of Gornja:
+!
+hostname Gornja
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.1 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 97.11.65.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 97.11.65.0 0.0.0.255 area 0
+!
+
+Configuration of Koper:
+!
+hostname Koper
+!
+interface Ethernet1/0/0
+ ip address 24.74.32.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 38.22.51.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 46.22.14.2 255.255.255.0
+ ip ospf cost 2
+ description "To Izola"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 24.74.32.0 0.0.0.255 area 0
+ network 38.22.51.0 0.0.0.255 area 0
+ network 46.22.14.0 0.0.0.255 area 0
+!
+
+Configuration of Radenc:
+!
+hostname Radenc
+!
+interface Ethernet1/0/0
+ ip address 74.54.68.2 255.255.255.0
+ ip ospf cost 1
+ description "To Gornja"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.48.18.1 255.255.255.0
+ ip ospf cost 1
+ description "To Murska"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 74.54.68.0 0.0.0.255 area 0
+ network 68.48.18.0 0.0.0.255 area 0
+!
+
+Configuration of Kranj:
+!
+hostname Kranj
+!
+interface Ethernet1/0/0
+ ip address 46.91.16.1 255.255.255.0
+ ip ospf cost 1
+ description "To Jeseni"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 24.74.32.1 255.255.255.0
+ ip ospf cost 1
+ description "To Koper"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 81.7.98.1 255.255.255.0
+ ip ospf cost 1
+ description "To Bled"
+ speed auto
+ duplex auto
+!
+interface Ethernet2/0/1
+ ip address 192.1.2.1 255.255.255.0
+ ip ospf cost 1
+ description "To PeerKranj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 46.91.16.0 0.0.0.255 area 0
+ network 24.74.32.0 0.0.0.255 area 0
+ network 81.7.98.0 0.0.0.255 area 0
+!
+
+Configuration of NovaGo:
+!
+hostname NovaGo
+!
+interface Ethernet1/0/0
+ ip address 66.32.58.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 41.46.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 35.14.13.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ajdovs"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 66.32.58.0 0.0.0.255 area 0
+ network 41.46.34.0 0.0.0.255 area 0
+ network 35.14.13.0 0.0.0.255 area 0
+!
+
+Configuration of Sloven:
+!
+hostname Sloven
+!
+interface Ethernet1/0/0
+ ip address 29.10.93.1 255.255.255.0
+ ip ospf cost 1
+ description "To Dravog"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 80.22.83.1 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 29.10.93.0 0.0.0.255 area 0
+ network 80.22.83.0 0.0.0.255 area 0
+!
+
+Configuration of Bled:
+!
+hostname Bled
+!
+interface Ethernet1/0/0
+ ip address 81.7.98.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 14.5.38.1 255.255.255.0
+ ip ospf cost 1
+ description "To Tolmin"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 81.7.98.0 0.0.0.255 area 0
+ network 14.5.38.0 0.0.0.255 area 0
+!
+
+Configuration of Murska:
+!
+hostname Murska
+!
+interface Ethernet1/0/0
+ ip address 68.48.18.2 255.255.255.0
+ ip ospf cost 1
+ description "To Radenc"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 68.87.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljutom"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 68.48.18.0 0.0.0.255 area 0
+ network 68.87.39.0 0.0.0.255 area 0
+!
+
+Configuration of PeerVelenj:
+!
+hostname PeerVelenj
+!
+interface Loopback0
+ ip address 129.1.2.1 255.255.255.0
+!
+interface Ethernet1/0/1
+ ip address 192.1.1.2 255.255.255.0
+ ip ospf cost 1
+ description "To Velenj"
+ speed auto
+ duplex auto
+!
+
+Configuration of Ptuj:
+!
+hostname Ptuj
+!
+interface Ethernet1/0/0
+ ip address 57.16.34.2 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 19.68.42.2 255.255.255.0
+ ip ospf cost 1
+ description "To Ormoz"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/2
+ ip address 93.96.23.1 255.255.255.0
+ ip ospf cost 1
+ description "To Maribo"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 57.16.34.0 0.0.0.255 area 0
+ network 19.68.42.0 0.0.0.255 area 0
+ network 93.96.23.0 0.0.0.255 area 0
+!
+
+Configuration of PeerKranj:
+!
+hostname PeerKranj
+!
+interface Loopback0
+ ip address 129.1.1.1 255.255.255.0
+!
+interface Ethernet1/0/1
+ ip address 192.1.2.2 255.255.255.0
+ ip ospf cost 1
+ description "To Kranj"
+ speed auto
+ duplex auto
+!
+
+Configuration of Krsko:
+!
+hostname Krsko
+!
+interface Ethernet1/0/0
+ ip address 64.61.35.1 255.255.255.0
+ ip ospf cost 1
+ description "To Rogasj"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 96.37.39.1 255.255.255.0
+ ip ospf cost 1
+ description "To NovoMe"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 64.61.35.0 0.0.0.255 area 0
+ network 96.37.39.0 0.0.0.255 area 0
+!
+
+Configuration of Trbovl:
+!
+hostname Trbovl
+!
+interface Ethernet1/0/0
+ ip address 36.56.11.1 255.255.255.0
+ ip ospf cost 1
+ description "To Lasko"
+ speed auto
+ duplex auto
+!
+interface Ethernet1/0/1
+ ip address 54.86.41.1 255.255.255.0
+ ip ospf cost 1
+ description "To Ljublj"
+ speed auto
+ duplex auto
+!
+router ospf 7
+ maximum-paths 32
+ network 36.56.11.0 0.0.0.255 area 0
+ network 54.86.41.0 0.0.0.255 area 0
+!
+

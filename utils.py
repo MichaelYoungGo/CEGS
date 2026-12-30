@@ -64,7 +64,7 @@ elif llm_provider == "DEEPSEEK":
     
     client = OpenAI(
         api_key=deepseek_config['api_key'],
-        base_url="https://api.deepseek.com/v1"
+        base_url=deepseek_config['base_url']
     )
     
     def ask_LLM(prompt: str):

@@ -33,16 +33,20 @@ CEGS is an advanced network configuration synthesis system that leverages Graph 
    docker run -d --name batfish -p 9997:9997 -p 9996:9996 batfish/batfish:latest
    ```
 
-4. **Configure environment variables**: 
-   Set your LLM API key in `setting.json`.
+4. **Configure environment variables**:
+   Export the API key for the provider selected in `setting.json`. The program reads `OPENAI_API_KEY`, `GEMINI_API_KEY`, or `DEEPSEEK_API_KEY` from the environment and does not use the placeholder values in `setting.json`.
+
+   ```bash
+   export DEEPSEEK_API_KEY="your-deepseek-api-key"
+   ```
 
 ### Configuration
 
-The tool uses a setting file `setting.json` to specify all necessary parameters. You can adjust these parameters according to your needs. Before running, modify the `setting.json` file to set up system parameters, especially the LLM provider and API key.
+The tool uses a setting file `setting.json` to specify all necessary parameters. You can adjust these parameters according to your needs. Before running, modify the `setting.json` file to set up system parameters, especially the LLM provider and model. Put the API key in the matching environment variable, not in this file.
 
 #### Key Setting Categories:
 
-- **LLM**: Choose from OPENAI, GEMINI, or DEEPSEEK providers and set corresponding API keys and models
+- **LLM**: Choose from OPENAI, GEMINI, or DEEPSEEK providers and set the corresponding model. API keys are read from `OPENAI_API_KEY`, `GEMINI_API_KEY`, or `DEEPSEEK_API_KEY`.
 - **AI Models**: Set paths for GNN model and sentence transformer  
 - **Data Paths**: Set paths for example library, intent types, and input files
 - **Output Paths**: Set directories for generated device configurations

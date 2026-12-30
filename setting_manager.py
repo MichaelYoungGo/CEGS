@@ -21,22 +21,31 @@ class SettingManager:
     
     def get_llm_provider(self) -> str:
         return self.get("LLM_PROVIDER", "GEMINI")
+
+    def _api_key_from_env(self, env_name: str) -> str:
+        api_key = os.environ.get(env_name, "").strip()
+        if not api_key:
+            raise ValueError(
+                f"Missing API key: set the {env_name} environment variable before running."
+            )
+        return api_key
     
     def get_gemini_config(self):
         return {
-            "api_key": self.get("GEMINI_API_KEY"),
+            "api_key": self._api_key_from_env("GEMINI_API_KEY"),
             "model": self.get("GEMINI_MODEL", "gemini-2.5-flash-preview-05-20")
         }
     
     def get_openai_config(self):
         return {
-            "api_key": self.get("OPENAI_API_KEY"),
+            "api_key": self._api_key_from_env("OPENAI_API_KEY"),
             "model": self.get("OPENAI_MODEL", "gpt-4o")
         }
     
     def get_deepseek_config(self):
         return {
-            "api_key": self.get("DEEPSEEK_API_KEY"),
+            "api_key": self._api_key_from_env("DEEPSEEK_API_KEY"),
+            "base_url": self.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com/v1"),
             "model": self.get("DEEPSEEK_MODEL", "deepseek-chat")
         }
     
