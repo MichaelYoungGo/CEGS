@@ -5,4 +5,10 @@ wiki-news-300d-1M-subword.vec/
 __pycache__/
 
 # IDE configuration
-.idea/ 
+.idea/
+
+# Runtime synthesis artifacts
+/batfish/
+/output/
+/responses/
+/routing_policy_templates.json
